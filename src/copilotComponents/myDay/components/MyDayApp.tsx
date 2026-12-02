@@ -66,7 +66,7 @@ const MyDayApp: React.FunctionComponent<IMyDayAppProps> = (props) => {
 
   const content =
     displayMode === 'fullscreen' ? (
-      <MyDayFullscreen {...experience} />
+      <MyDayFullscreen {...experience} useHostSizing />
     ) : (
       <MyDayInline
         {...experience}

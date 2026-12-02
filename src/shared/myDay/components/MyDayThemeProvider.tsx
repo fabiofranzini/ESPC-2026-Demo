@@ -15,7 +15,7 @@ const useStyles = makeStyles({
     // provider lets that surface bleed through — in dark mode the child controls
     // resolve dark tokens correctly but the root stays white. Using a themed
     // neutral background makes the root div follow the host theme.
-    backgroundColor: tokens.colorNeutralBackground1
+    backgroundColor: tokens.colorTransparentBackground
   }
 });
 

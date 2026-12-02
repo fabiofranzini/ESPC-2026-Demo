@@ -5,6 +5,9 @@ import { AgentsColor, Sparkle24Filled } from '@fluentui/react-icons';
 
 import type { IMyDayData } from '../../models/myDay';
 
+const shortViewport = '@media (max-height: 540px)';
+const narrowToolbar = '@container my-day-toolbar (max-width: 640px)';
+
 const useStyles = makeStyles({
   root: {
     display: 'flex',
@@ -18,7 +21,10 @@ const useStyles = makeStyles({
     color: tokens.colorNeutralForegroundOnBrand,
     backgroundImage: `linear-gradient(120deg, ${tokens.colorBrandBackground} 0%, ${tokens.colorCompoundBrandBackgroundPressed} 100%)`,
     boxShadow: tokens.shadow8,
-    '@media (max-height: 540px)': { padding: '8px 12px', justifyContent: 'center' }
+    [shortViewport]: {
+      padding: '8px 12px',
+      [narrowToolbar]: { justifyContent: 'center' }
+    }
   },
   glyph: {
     flexShrink: 0,
@@ -29,7 +35,11 @@ const useStyles = makeStyles({
     height: '44px',
     borderRadius: tokens.borderRadiusCircular,
     backgroundColor: 'rgba(255, 255, 255, 0.18)',
-    '@media (max-height: 540px)': { display: 'none' }
+    [shortViewport]: {
+      width: '36px',
+      height: '36px',
+      [narrowToolbar]: { display: 'none' }
+    }
   },
   text: {
     display: 'flex',
@@ -37,7 +47,7 @@ const useStyles = makeStyles({
     gap: '2px',
     flexGrow: 1,
     minWidth: '200px',
-    '@media (max-height: 540px)': { display: 'none' }
+    [shortViewport]: { [narrowToolbar]: { display: 'none' } }
   },
   title: {
     fontWeight: tokens.fontWeightSemibold,

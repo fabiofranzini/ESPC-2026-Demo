@@ -83,6 +83,44 @@ async function capture(focus, mode, theme, width, panel = 'none') {
   } finally { await page.close(); }
 }
 try {
+  const expandedHost = await browser.newPage({ viewport: { width: 1280, height: 900 }, reducedMotion: 'reduce' });
+  try {
+    await expandedHost.route(`${base}/expanded-host`, route => route.fulfill({ contentType: 'text/html', body: `
+      <style>body{margin:0}iframe{display:block;width:100%;height:424px;border:0}</style>
+      <iframe title="Copilot panel" src="/?mode=fullscreen"></iframe>` }));
+    await expandedHost.goto(`${base}/expanded-host`);
+    const dashboard = expandedHost.frameLocator('iframe').locator('[data-display-mode="fullscreen"]');
+    await dashboard.waitFor();
+    const contentHeight = await dashboard.evaluate(element => element.offsetHeight);
+    assert(contentHeight > 700, 'The expanded dashboard must expose its natural height to the host observer.');
+    await expandedHost.locator('iframe').evaluate((frame, height) => {
+      frame.style.height = `${Math.min(innerHeight, height)}px`;
+    }, contentHeight);
+    const panel = expandedHost.frameLocator('iframe');
+    const footer = await panel.getByRole('link', { name: 'Give feedback' }).boundingBox();
+    assert(footer && footer.y > 700, 'The footer should follow the expanded dashboard content.');
+    await panel.getByRole('link', { name: 'Give feedback' }).scrollIntoViewIfNeeded();
+    assert(await panel.getByRole('link', { name: 'Give feedback' }).isVisible());
+  } finally { await expandedHost.close(); }
+  const shortDashboard = await browser.newPage({ viewport: { width: 1280, height: 424 }, reducedMotion: 'reduce' });
+  try {
+    await shortDashboard.goto(`${base}/?mode=fullscreen`);
+    await shortDashboard.getByRole('button', { name: 'Plan my day', exact: true }).waitFor();
+    assert(await shortDashboard.getByText('Start your day smart', { exact: true }).isVisible(),
+      'A wide Copilot panel should retain the banner title even when it is short.');
+    const widgets = shortDashboard.getByRole('region', { name: 'Dashboard widgets' });
+    const widgetSize = await widgets.evaluate(element => ({ height: element.clientHeight, contentHeight: element.scrollHeight }));
+    assert(widgetSize.height > 424 && widgetSize.contentHeight <= widgetSize.height + 1, JSON.stringify(widgetSize));
+    const footer = shortDashboard.getByRole('link', { name: 'Give feedback' });
+    await footer.scrollIntoViewIfNeeded();
+    const footerPosition = await footer.boundingBox();
+    assert(footerPosition && footerPosition.y + footerPosition.height <= 424,
+      'Page scrolling should reach the footer when the host keeps the iframe short.');
+    await shortDashboard.setViewportSize({ width: 380, height: 424 });
+    assert(!await shortDashboard.getByText('Start your day smart', { exact: true }).isVisible(),
+      'The short, narrow dashboard should retain the compact banner.');
+    assert(await shortDashboard.getByRole('button', { name: 'Plan my day', exact: true }).isVisible());
+  } finally { await shortDashboard.close(); }
   for (const focus of ['summary', 'meetings', 'tasks', 'news', 'mail', 'plan']) {
     await capture(focus, 'inline', 'light', 760);
     await capture(focus, 'inline', 'light', 340);

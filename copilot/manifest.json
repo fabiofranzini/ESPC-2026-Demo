@@ -1,7 +1,7 @@
 {
   "$schema": "https://developer.microsoft.com/json-schemas/teams/v1.29/MicrosoftTeams.schema.json",
   "manifestVersion": "1.29",
-  "version": "1.2.0",
+  "version": "1.2.2",
   "id": "6aae00b7-e2d7-4481-913a-896db5eba2bd",
   "developer": {
     "name": "Microsoft 365 PnP Community",
@@ -14,7 +14,7 @@
     "outline": "outline.png"
   },
   "name": {
-    "short": "My Day",
+    "short": "My Day App",
     "full": "My Day — Personal Cockpit for Microsoft Copilot and Teams"
   },
   "description": {
@@ -25,7 +25,7 @@
   "staticTabs": [
     {
       "entityId": "myDay",
-      "name": "My Day",
+      "name": "My Day App",
       "contentUrl": "https://{teamSiteDomain}/_layouts/15/TeamsLogon.aspx?SPFX=true&dest=/_layouts/15/teamshostedapp.aspx%3Fteams%26personal%26componentId=7a9f58ee-b744-4970-bb55-63afb7cc4420%26forceLocale={locale}",
       "scopes": ["personal"]
     }

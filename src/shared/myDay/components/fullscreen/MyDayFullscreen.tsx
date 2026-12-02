@@ -33,6 +33,7 @@ export interface IMyDayFullscreenProps {
   planButtonIcon?: React.ReactElement;
   renderPlanPanel?: (props: IPlanMyDayPanelProps) => React.ReactNode;
   renderChatPanel?: (props: IRightPanelOptions) => React.ReactNode;
+  useHostSizing?: boolean;
 }
 
 const useStyles = makeStyles({
@@ -47,6 +48,12 @@ const useStyles = makeStyles({
     boxSizing: 'border-box',
     fontFamily: tokens.fontFamilyBase,
     backgroundColor: tokens.colorNeutralBackground2
+  },
+  hostSized: {
+    // Let SPFx measure the content when Copilot initially grants a short iframe.
+    height: 'auto',
+    minHeight: '100dvh',
+    maxHeight: 'none'
   },
   main: {
     display: 'flex',
@@ -81,6 +88,8 @@ const useStyles = makeStyles({
   },
   toolbar: {
     flexShrink: 0,
+    containerType: 'inline-size',
+    containerName: 'my-day-toolbar',
     padding: '0 24px 20px',
     '@media (max-height: 540px)': { padding: '0 12px 8px' }
   },
@@ -284,7 +293,7 @@ const MyDayFullscreen: React.FunctionComponent<IMyDayFullscreenProps> = (props) 
   }
 
   return (
-    <div className={styles.root} data-display-mode="fullscreen">
+    <div className={mergeClasses(styles.root, props.useHostSizing && styles.hostSized)} data-display-mode="fullscreen">
       <div className={mergeClasses(styles.main, openPanel !== 'none' ? styles.mainWithPanel : undefined)}>
         <div className={mergeClasses(styles.layout, styles.hero, enterAt(0))}>
           <FullscreenHero
