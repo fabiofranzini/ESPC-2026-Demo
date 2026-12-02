@@ -1,0 +1,25 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx/client-side-component-manifest.schema.json",
+  "id": "5daff8b9-9c39-4c9c-a32b-98ab4ab6c8da",
+  "alias": "MyDayCopilotComponent",
+  "componentType": "CopilotComponent",
+  "copilotType": "Ux",
+  "version": "*",
+  "manifestVersion": 2,
+
+  "capabilities": {
+    "availableDisplayModes": ["inline", "fullscreen"]
+  },
+
+  "tools": [
+    {
+      "name": "MyDayTool",
+      "description": {
+        "default": "Renders the signed-in user's personalized My Day summary (time-aware greeting, next meeting, tasks due today, latest news and important mail) on the Copilot canvas. Starts inline and expands to a full-screen daily dashboard with an agenda timeline, tasks completion ring, important mail, news wall, quick actions and a Plan my day focus assistant."
+      },
+      "propertiesSchema": {
+        "id": "$../../../lib/copilotComponents/myDay/MyDayCopilotComponentProperties.js:default;"
+      }
+    }
+  ]
+}

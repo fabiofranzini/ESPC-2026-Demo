@@ -1,0 +1,22 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "my-day-copilot-component": {
+      "components": [
+        {
+          "entrypoint": "./lib/copilotComponents/myDay/MyDayCopilotComponent.js",
+          "manifest": "./src/copilotComponents/myDay/MyDayCopilotComponent.manifest.json"
+        },
+        {
+          "entrypoint": "./lib/webparts/myDay/MyDayWebPart.js",
+          "manifest": "./src/webparts/myDay/MyDayWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "MyDayWebPartStrings": "lib/webparts/myDay/loc/{locale}.js"
+  }
+}

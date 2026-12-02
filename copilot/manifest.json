@@ -1,0 +1,49 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/teams/v1.29/MicrosoftTeams.schema.json",
+  "manifestVersion": "1.29",
+  "version": "1.2.0",
+  "id": "6aae00b7-e2d7-4481-913a-896db5eba2bd",
+  "developer": {
+    "name": "Microsoft 365 PnP Community",
+    "websiteUrl": "https://pnp.github.io/",
+    "privacyUrl": "https://privacy.microsoft.com/",
+    "termsOfUseUrl": "https://www.microsoft.com/servicesagreement"
+  },
+  "icons": {
+    "color": "color.png",
+    "outline": "outline.png"
+  },
+  "name": {
+    "short": "My Day",
+    "full": "My Day — Personal Cockpit for Microsoft Copilot and Teams"
+  },
+  "description": {
+    "short": "Your personal daily cockpit — meetings, tasks, news and mail at a glance.",
+    "full": "My Day is a personalized daily cockpit in Microsoft Copilot and a personal app in Microsoft Teams. It surfaces your next meeting, tasks due today, SharePoint news and important mail. The full dashboard includes an agenda timeline, task progress and a read-only Plan my day assistant. This sample uses demo data."
+  },
+  "accentColor": "#FFFFFF",
+  "staticTabs": [
+    {
+      "entityId": "myDay",
+      "name": "My Day",
+      "contentUrl": "https://{teamSiteDomain}/_layouts/15/TeamsLogon.aspx?SPFX=true&dest=/_layouts/15/teamshostedapp.aspx%3Fteams%26personal%26componentId=7a9f58ee-b744-4970-bb55-63afb7cc4420%26forceLocale={locale}",
+      "scopes": ["personal"]
+    }
+  ],
+  "copilotAgents": {
+    "declarativeAgents": [
+      {
+        "id": "myDayAgent",
+        "file": "declarativeAgent.json"
+      }
+    ]
+  },
+  "permissions": [
+    "identity"
+  ],
+  "validDomains": ["*.sharepoint.com", "login.microsoftonline.com"],
+  "webApplicationInfo": {
+    "resource": "https://{teamSiteDomain}",
+    "id": "00000003-0000-0ff1-ce00-000000000000"
+  }
+}

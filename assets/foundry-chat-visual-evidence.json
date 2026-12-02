@@ -1,0 +1,38 @@
+{
+  "states": 4,
+  "failures": 0,
+  "records": [
+    {
+      "host": "sharepoint",
+      "theme": "light",
+      "scenario": "text",
+      "width": 1100,
+      "filename": "sharepoint-foundry-chat-light-text.png",
+      "sha256": "741ebfb083e0c202cdacee94682a645b0379597c3f853db8dac89044016bd740"
+    },
+    {
+      "host": "teams",
+      "theme": "dark",
+      "scenario": "summary",
+      "width": 1100,
+      "filename": "teams-foundry-chat-dark-summary.png",
+      "sha256": "60d8eb78ae26cbb4eefc00059b8bee6d6c333b533946161af5d4daeff6dbc5ef"
+    },
+    {
+      "host": "teams",
+      "theme": "contrast",
+      "scenario": "tool",
+      "width": 520,
+      "filename": "teams-foundry-chat-contrast-tool.png",
+      "sha256": "fb6c158b5b578b12064fec497be2c900b3e5666be86878a8597a41c5a47728c6"
+    },
+    {
+      "host": "teams",
+      "theme": "light",
+      "scenario": "interrupted",
+      "width": 380,
+      "filename": "teams-foundry-chat-light-interrupted.png",
+      "sha256": "c827dcfbe809d0b8ca25e8ceddb8e483a45de3a074c08a23d0f2bbf36918c29b"
+    }
+  ]
+}

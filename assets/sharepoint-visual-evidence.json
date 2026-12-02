@@ -1,0 +1,263 @@
+{
+  "generatedAt": "2026-12-02T14:08:45.701Z",
+  "states": 20,
+  "failures": 0,
+  "records": [
+    {
+      "theme": "light",
+      "state": "compact",
+      "filename": "sharepoint-compact-light.png",
+      "sha256": "ee40e3c40240b08ecd3cc4e250f4faca887f840f20f6dfca1a0735846130d4e7"
+    },
+    {
+      "theme": "light",
+      "state": "dialog-at-threshold",
+      "size": {
+        "width": 912,
+        "height": 684
+      },
+      "palette": {
+        "surface": "rgb(250, 250, 250)",
+        "dashboard": "rgb(250, 250, 250)",
+        "font": "\"Segoe UI\", \"Segoe UI Web (West European)\", -apple-system, \"system-ui\", Roboto, \"Helvetica Neue\", sans-serif",
+        "themeToken": "#fafafa",
+        "backdrop": "rgba(0, 0, 0, 0.4)"
+      },
+      "filename": "sharepoint-dialog-light.png",
+      "sha256": "e27bf95585582f63a9e00e3597a1cb940bc0bc5012dec2d426129fdf6d75ff17"
+    },
+    {
+      "theme": "light",
+      "state": "settings-card-at-threshold",
+      "settingsCard": {
+        "columnWidth": 380,
+        "columnHeight": 682,
+        "dashboardHeight": 682,
+        "top": 12,
+        "right": 12,
+        "bottom": 12,
+        "left": 12,
+        "horizontalToken": 12,
+        "verticalToken": 12,
+        "borderRadius": 6,
+        "largeRadiusToken": 6,
+        "background": "rgb(255, 255, 255)",
+        "dashboardBackground": "rgb(250, 250, 250)",
+        "borderColor": "rgba(0, 0, 0, 0)",
+        "shadow": "rgba(0, 0, 0, 0.12) 0px 0px 2px 0px, rgba(0, 0, 0, 0.14) 0px 2px 4px 0px"
+      },
+      "filename": "sharepoint-settings-card-light.png",
+      "sha256": "762e5540ddb9c4c90f603fd88a86fd85c7124d412a414b4005035111ceb79c5b"
+    },
+    {
+      "theme": "light",
+      "state": "plan-stream-loading",
+      "filename": "sharepoint-plan-loading-light.png",
+      "sha256": "9fc198fad2d942b82558c5531166e158fe8a89984fc288c301edccdb2d89d39e"
+    },
+    {
+      "theme": "light",
+      "state": "plan-stream-partial",
+      "filename": "sharepoint-plan-streaming-light.png",
+      "sha256": "de010a79c322120e46b723d356b128651daadfdba76b2edba8ef1fc692c6a3b6"
+    },
+    {
+      "theme": "light",
+      "state": "plan-stream-explanation",
+      "filename": "sharepoint-plan-explanation-light.png",
+      "sha256": "1d82e99cb95a803f11f1ef28c10f72d616b6240c806c92db64b4bc15b2be0405"
+    },
+    {
+      "theme": "light",
+      "state": "plan-card-at-threshold",
+      "planCard": {
+        "columnWidth": 380,
+        "columnHeight": 682,
+        "dashboardHeight": 682,
+        "top": 12,
+        "right": 12,
+        "bottom": 12,
+        "left": 12,
+        "horizontalToken": 12,
+        "verticalToken": 12,
+        "borderRadius": 6,
+        "largeRadiusToken": 6,
+        "background": "rgb(255, 255, 255)",
+        "dashboardBackground": "rgb(250, 250, 250)",
+        "borderColor": "rgba(0, 0, 0, 0)",
+        "shadow": "rgba(0, 0, 0, 0.12) 0px 0px 2px 0px, rgba(0, 0, 0, 0.14) 0px 2px 4px 0px"
+      },
+      "filename": "sharepoint-plan-card-light.png",
+      "sha256": "6b144b9a48dfb5b04baa125267e900e86b088205864fbe94b1dfc94c5ad9963f"
+    },
+    {
+      "theme": "light",
+      "state": "plan-card-wide",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "planCard": {
+        "columnWidth": 380,
+        "columnHeight": 853,
+        "dashboardHeight": 853,
+        "top": 12,
+        "right": 12,
+        "bottom": 12,
+        "left": 12,
+        "horizontalToken": 12,
+        "verticalToken": 12,
+        "borderRadius": 6,
+        "largeRadiusToken": 6,
+        "background": "rgb(255, 255, 255)",
+        "dashboardBackground": "rgb(250, 250, 250)",
+        "borderColor": "rgba(0, 0, 0, 0)",
+        "shadow": "rgba(0, 0, 0, 0.12) 0px 0px 2px 0px, rgba(0, 0, 0, 0.14) 0px 2px 4px 0px"
+      }
+    },
+    {
+      "theme": "light",
+      "state": "closed-on-resize",
+      "viewport": {
+        "width": 959,
+        "height": 720
+      }
+    },
+    {
+      "theme": "light",
+      "state": "closed-on-resize",
+      "viewport": {
+        "width": 960,
+        "height": 719
+      }
+    },
+    {
+      "theme": "dark",
+      "state": "compact",
+      "filename": "sharepoint-compact-dark.png",
+      "sha256": "7833d638c4ec51a133bad39367970c15bedb6a7a2cf284c948882b3499bc441c"
+    },
+    {
+      "theme": "dark",
+      "state": "dialog-at-threshold",
+      "size": {
+        "width": 912,
+        "height": 684
+      },
+      "palette": {
+        "surface": "rgb(31, 31, 31)",
+        "dashboard": "rgb(31, 31, 31)",
+        "font": "\"Segoe UI\", \"Segoe UI Web (West European)\", -apple-system, \"system-ui\", Roboto, \"Helvetica Neue\", sans-serif",
+        "themeToken": "#1f1f1f",
+        "backdrop": "rgba(0, 0, 0, 0.5)"
+      },
+      "filename": "sharepoint-dialog-dark.png",
+      "sha256": "8669a160c201aeedf1ad419e52d9fee4d22d0f43f191cfdc6774548a9cd29e57"
+    },
+    {
+      "theme": "dark",
+      "state": "settings-card-at-threshold",
+      "settingsCard": {
+        "columnWidth": 380,
+        "columnHeight": 682,
+        "dashboardHeight": 682,
+        "top": 12,
+        "right": 12,
+        "bottom": 12,
+        "left": 12,
+        "horizontalToken": 12,
+        "verticalToken": 12,
+        "borderRadius": 6,
+        "largeRadiusToken": 6,
+        "background": "rgb(41, 41, 41)",
+        "dashboardBackground": "rgb(31, 31, 31)",
+        "borderColor": "rgba(0, 0, 0, 0)",
+        "shadow": "rgba(0, 0, 0, 0.24) 0px 0px 2px 0px, rgba(0, 0, 0, 0.28) 0px 2px 4px 0px"
+      },
+      "filename": "sharepoint-settings-card-dark.png",
+      "sha256": "eaf86685ee28d4628b019f2f51204b9aac161ba2a6706ce41cbde502b1edbd52"
+    },
+    {
+      "theme": "dark",
+      "state": "plan-stream-loading",
+      "filename": "sharepoint-plan-loading-dark.png",
+      "sha256": "21f8132f6a299231838fbe7af70200d98ad233c259a9d15392ca6ef7dab9396c"
+    },
+    {
+      "theme": "dark",
+      "state": "plan-stream-partial",
+      "filename": "sharepoint-plan-streaming-dark.png",
+      "sha256": "32a683f8d151c368589aa019d8b92497b0e2448beb22f0032ad25d3ea361e910"
+    },
+    {
+      "theme": "dark",
+      "state": "plan-stream-explanation",
+      "filename": "sharepoint-plan-explanation-dark.png",
+      "sha256": "d9baf2cabae3c7b245c3bdc93b72d9164c06985bbae9379233e7a04a32a4fafd"
+    },
+    {
+      "theme": "dark",
+      "state": "plan-card-at-threshold",
+      "planCard": {
+        "columnWidth": 380,
+        "columnHeight": 682,
+        "dashboardHeight": 682,
+        "top": 12,
+        "right": 12,
+        "bottom": 12,
+        "left": 12,
+        "horizontalToken": 12,
+        "verticalToken": 12,
+        "borderRadius": 6,
+        "largeRadiusToken": 6,
+        "background": "rgb(41, 41, 41)",
+        "dashboardBackground": "rgb(31, 31, 31)",
+        "borderColor": "rgba(0, 0, 0, 0)",
+        "shadow": "rgba(0, 0, 0, 0.24) 0px 0px 2px 0px, rgba(0, 0, 0, 0.28) 0px 2px 4px 0px"
+      },
+      "filename": "sharepoint-plan-card-dark.png",
+      "sha256": "3595c1324854ecffa749355cd9bc34ca0d973503bc24345a939d34aca60f5175"
+    },
+    {
+      "theme": "dark",
+      "state": "plan-card-wide",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "planCard": {
+        "columnWidth": 380,
+        "columnHeight": 853,
+        "dashboardHeight": 853,
+        "top": 12,
+        "right": 12,
+        "bottom": 12,
+        "left": 12,
+        "horizontalToken": 12,
+        "verticalToken": 12,
+        "borderRadius": 6,
+        "largeRadiusToken": 6,
+        "background": "rgb(41, 41, 41)",
+        "dashboardBackground": "rgb(31, 31, 31)",
+        "borderColor": "rgba(0, 0, 0, 0)",
+        "shadow": "rgba(0, 0, 0, 0.24) 0px 0px 2px 0px, rgba(0, 0, 0, 0.28) 0px 2px 4px 0px"
+      }
+    },
+    {
+      "theme": "dark",
+      "state": "closed-on-resize",
+      "viewport": {
+        "width": 959,
+        "height": 720
+      }
+    },
+    {
+      "theme": "dark",
+      "state": "closed-on-resize",
+      "viewport": {
+        "width": 960,
+        "height": 719
+      }
+    }
+  ]
+}
