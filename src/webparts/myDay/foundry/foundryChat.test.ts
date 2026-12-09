@@ -52,7 +52,7 @@ test('posts completed history and puts the current snapshot only in the newest u
   expect(FOUNDRY_CHAT_CONFIG.audience).toBe('https://ai.azure.com');
   expect(request).toHaveBeenCalledTimes(1);
   expect(request).toHaveBeenCalledWith(
-    'https://my-day-mock-resource.services.ai.azure.com/api/projects/my-day-mock/agents/plan-my-day/endpoint/protocols/openai/responses?api-version=v1',
+    `${FOUNDRY_CHAT_CONFIG.endpoint}?api-version=v1`,
     expect.objectContaining({
       method: 'POST', credentials: 'omit', redirect: 'error',
       headers: expect.objectContaining({ Authorization: 'Bearer delegated-token', Accept: 'text/event-stream' })
